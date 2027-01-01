@@ -84,6 +84,7 @@ h3 { font-size: 1.5rem; margin: 0; }
 .project:nth-of-type(even) { grid-template-columns: 1fr 1.2fr; }
 .project:nth-of-type(even) img { order: 2; }
 .project img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; }
+.project img.photo { aspect-ratio: 11 / 10; }
 .project h3 { font-size: 1.8rem; font-weight: 800; }
 .more { color: var(--blue); font-weight: 600; text-decoration: underline; }
 .project:hover h3 { color: var(--blue); }
@@ -98,6 +99,7 @@ h3 { font-size: 1.5rem; margin: 0; }
 .detail { max-width: 860px; margin: 0 auto; padding: 48px 20px 64px; }
 .detail > img { width: 100%; border-radius: 8px; margin: 28px 0; }
 .detail > img.portrait { max-height: 620px; object-fit: cover; }
+.detail > img.photo { max-width: 680px; }
 .detail h2 { font-size: 1.5rem; margin: 2.2rem 0 0.6rem; }
 .detail > p, .detail > ul { max-width: 42em; }
 .detail li { margin-bottom: 0.5em; }
