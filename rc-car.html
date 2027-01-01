@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Remote-controlled car | Evan Burns</title>
+    <meta name="description" content="A car that a teammate and I modeled in Onshape, 3D printed, wired and assembled. I am moving its controls from Wi-Fi to Bluetooth, with a controller that runs on an iPhone.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="name" href="index.html">Evan Burns</a>
+        <nav>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#about">About</a>
+            <a href="https://github.com/EvanJacobBurns">GitHub</a>
+        </nav>
+    </header>
+
+    <main class="detail">
+        <h1>Remote-controlled car</h1>
+        <p class="where">Tufts Electric Racing Club, September 2026 to present</p>
+        <img src="images/rc-car-controller.png" alt="Phone controller for the car, with a throttle pad, a steering pad and a red STOP button">
+
+        <p>A teammate and I modeled a remote-controlled car in Onshape, then 3D printed, wired and assembled it. The car runs on a Raspberry Pi Pico, which I first controlled over Wi-Fi from a Python program on my laptop.</p>
+
+        <h2>Switching from Wi&#8209;Fi to Bluetooth</h2>
+        <p>The Wi-Fi connection kept timing out, so I decided to switch the controls to Bluetooth, even though that meant reworking a controller I already had. I am also adding a controller that runs on an iPhone, shown above.</p>
+
+        <h2>How the phone controller works</h2>
+        <ul>
+            <li><strong>Driving:</strong> One pad sets the throttle and the other sets the steering. Both return to neutral when you let go.</li>
+            <li><strong>Stopping:</strong> A STOP button cuts the throttle and centers the steering. The controller also sends a stop command if the page is closed or hidden.</li>
+            <li><strong>Connection:</strong> It resends its command at least every 0.2 seconds, shows a warning if the Pico has not replied for 2.5 seconds, and tries to reconnect if the link drops.</li>
+            <li><strong>Tuning:</strong> Maximum speed, steering limits and steering offset can be changed from the phone.</li>
+        </ul>
+        <p><a href="https://github.com/EvanJacobBurns/rc-car">See the controller code on GitHub</a></p>
+
+        <h2>What I learned</h2>
+        <p>I expected a car project to be mostly mechanical, but much of mine has been code, electronics, and getting a laptop to talk to a microcontroller.</p>
+
+        <p class="next"><a href="index.html#projects">All projects</a> <a href="claw-machine.html">Next: Movement-controlled claw machine</a></p>
+    </main>
+
+
+    <footer>
+        <p>Evan Burns, mechanical engineering at Tufts University</p>
+        <!-- Add a LinkedIn link here -->
+        <a href="https://github.com/EvanJacobBurns">GitHub</a>
+    </footer>
+
+</body>
+</html>

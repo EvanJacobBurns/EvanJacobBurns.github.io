@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Movement-controlled claw machine | Evan Burns</title>
+    <meta name="description" content="A claw machine for children aged 5 to 7. A webcam tracks the player, and the claw copies how they move.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="name" href="index.html">Evan Burns</a>
+        <nav>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#about">About</a>
+            <a href="https://github.com/EvanJacobBurns">GitHub</a>
+        </nav>
+    </header>
+
+    <main class="detail">
+        <h1>Movement-controlled claw machine</h1>
+        <p class="where">Tufts Simple Robotics, final project, fall 2026</p>
+        <img class="portrait" src="images/claw-machine.jpg" alt="LEGO claw machine beside a cardboard track with small stuffed animals">
+
+        <p>Our final project was to create an interactive, playful robotic experience for children aged 5 to 7. My group put a twist on an arcade favorite and made a claw machine controlled by movement.</p>
+        <p>Instead of using a joystick, the claw mirrored the kids. It moved left as they moved left, and opened and closed as they moved their hands apart and together. They won by picking up a stuffed animal and moving it to a basket.</p>
+        <div class="video">
+            <iframe src="https://www.youtube.com/embed/PE5aoZe87EE" title="Claw machine demonstration" allowfullscreen></iframe>
+        </div>
+        <p class="caption"><a href="https://www.youtube.com/watch?v=PE5aoZe87EE">Watch the video on YouTube</a></p>
+
+        <h2>How it works</h2>
+        <ul>
+            <li><strong>Tracking:</strong> A webcam tracked the player's movements, and the claw machine mimicked them.</li>
+            <li><strong>Robot:</strong> We built a two-pronged claw on top of a car from LEGO SPIKE Prime kits. Two motors drove the car left and right, one raised and lowered the claw, and one opened and closed it. The claw moved up once it had grasped a stuffed animal.</li>
+        </ul>
+
+        <p class="next"><a href="index.html#projects">All projects</a> <a href="robot-arm.html">Next: Robot arm</a></p>
+    </main>
+
+
+    <footer>
+        <p>Evan Burns, mechanical engineering at Tufts University</p>
+        <!-- Add a LinkedIn link here -->
+        <a href="https://github.com/EvanJacobBurns">GitHub</a>
+    </footer>
+
+</body>
+</html>
